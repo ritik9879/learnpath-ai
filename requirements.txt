@@ -1,0 +1,9 @@
+# Versions verified in a clean Python 3.12 venv on 14 Dec 2026 (Python 3.10+ supported).
+streamlit>=1.40,<2
+google-genai>=1.0,<4
+mcp>=1.9,<3
+python-dotenv>=1.0,<2
+jsonschema>=4.20,<5
+fpdf2>=2.8,<3
+pytest>=8.0,<10
+pytest-asyncio>=0.24,<2

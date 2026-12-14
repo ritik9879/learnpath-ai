@@ -1,0 +1,41 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.pytest_cache/
+outputs/*
+!outputs/.gitkeep
+.DS_Store
+*.log
+
+# API keys and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Local debugging scripts
+debug_*.py
+inspect_*.py
+generate_*mcp_url.py
+check_gemini_models.py
+test_drive_*.py
+test_notion_*.py
+test_gemini_models.py
+test_mcp_connection.py
+*.bak
